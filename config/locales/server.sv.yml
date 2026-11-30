@@ -6,6 +6,12 @@
 
 sv:
   site_settings:
+    yearly_review_enabled: "Aktivera årsöversikten. Den 1 januari skapas automatiskt ett ämne som sammanfattar forumets aktivitet under föregående år."
+    yearly_review_categories: "Offentliga kategorier att sammanfatta. Ett inlägg med statistik skapas för var och en av de 5 främsta kategorierna i listan. Lämna tomt om du vill använda de 5 främsta offentliga kategorierna."
+    yearly_review_exclude_staff: "Uteslut personalen från medlemsstatistiken."
+    yearly_review_include_user_stats: "Lägg till statistik som identifierar medlemmar."
+    yearly_review_include_private_categories: "Ta med medlemsaktivitet från privata kategorier eller kategorier där läsning är begränsad i sammanfattningen."
+    yearly_review_publish_category: "Publiceringskategori för sammanfattningen. Vi rekommenderar starkt att du väljer personalkategorin eller en annan privat kategori, så att du kan granska ämnet innan du gör det offentligt."
     yearly_review_featured_badge: "Ange utmärkelsens hela namn. Kan lämnas tomt."
   yearly_review:
     topic_title: "%{year}: En granskning av året"
